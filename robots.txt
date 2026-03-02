@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seomagicianph04-jpg.github.io/1st-meridian-prime-c-77929/sitemap.xml
